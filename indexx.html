@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball API</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+
+
+<main class="cartao-formulario">
+ <h2>Busca de Personagens</h2>
+ <p class="instrucao">Digite o nome do personagem e clique em "Buscar" para aparecer as informações automaticamente.</p>
+
+
+
+
+ <form id="formulario-endereco">
+
+<label for="campo-personagem">Personagem</label>
+<div class="linha-busca">
+<input type="text" id="campo-personagem" placeholder="Ex: Goku" required>
+<button type="submit" id="botao-buscar">Buscar</button>
+ </div>
+
+
+<span id="mensagem-status" class="mensagem"></span>
+
+
+<label for="campo-genero">Gênero</label>
+ <input type="text" id="campo-genero" placeholder="Aguardando personagem..." readonly>
+
+ <label for="campo-ki">KI</label>
+<input type="text" id="campo-ki" placeholder="Aguardando busca..." readonly>
+
+ <label for="campo-maxki">MAXKI</label>
+<input type="text" id="campo-maxki" placeholder="Aguardando busca..." readonly>
+
+<label for="campo-raca">Raça</label>
+ <input type="text" id="campo-raca" placeholder="Aguardando busca..." readonly>
+
+ <label for="campo-afiliacao">Afiliação</label>
+<input type="text" id="campo-afiliacao" placeholder="Aguardando busca..." readonly>
+
+<img id="imagem-personagem" src="" alt="Imagem do personagem">
+
+
+</form>
+    </main>
+
+
+</body>
+</html>
